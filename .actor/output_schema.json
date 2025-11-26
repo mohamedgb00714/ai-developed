@@ -1,0 +1,13 @@
+{
+    "actorOutputSchemaVersion": 1,
+    "title": "GitHub Trending Repositories Results",
+    "description": "Scraped trending repositories from GitHub with comprehensive metrics",
+    "properties": {
+        "results": {
+            "title": "Trending Repositories",
+            "description": "Dataset containing all scraped trending repositories",
+            "type": "string",
+            "template": "{{links.apiDefaultDatasetUrl}}/items"
+        }
+    }
+}

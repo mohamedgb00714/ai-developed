@@ -1,0 +1,23 @@
+Run: npm run start
+
+> ai-developed@0.0.1 start
+> npm run start:dev
+
+
+> ai-developed@0.0.1 start:dev
+> tsx src/main.ts
+
+[32mINFO[39m  System info[90m {"apifyVersion":"3.5.2","apifyClientVersion":"2.20.0","crawleeVersion":"3.15.3","osType":"Linux","nodeVersion":"v24.10.0"}[39m
+[32mINFO[39m  Starting GitHub Trending Scraper[90m {"language":"","dateRange":"daily","spokenLanguage":"","maxItems":3}[39m
+[32mINFO[39m  Scraping URL: https://github.com/trending
+[32mINFO[39m [33m CheerioCrawler:[39m Starting the crawler.
+[32mINFO[39m [33m CheerioCrawler:[39m Processing https://github.com/trending
+[32mINFO[39m [33m CheerioCrawler:[39m Scraped: sansan0/TrendRadar[90m {"stars":28485,"starsToday":1428,"language":"Python"}[39m
+[32mINFO[39m [33m CheerioCrawler:[39m Scraped: google/adk-go[90m {"stars":4961,"starsToday":157,"language":"Go"}[39m
+[32mINFO[39m [33m CheerioCrawler:[39m Scraped: TapXWorld/ChinaTextbook[90m {"stars":59151,"starsToday":340,"language":"Roff"}[39m
+[32mINFO[39m [33m CheerioCrawler:[39m Successfully scraped 3 repositories
+[32mINFO[39m [33m CheerioCrawler:[39m Crawler reached the maxRequestsPerCrawl limit of 1 requests and will shut down soon. Requests that are in progress will be allowed to finish.
+[32mINFO[39m [33m CheerioCrawler:[39m Earlier, the crawler reached the maxRequestsPerCrawl limit of 1 requests and all requests that were in progress at that time have now finished. In total, the crawler processed 1 requests and will shut down.
+[32mINFO[39m [33m CheerioCrawler:[39m Final request statistics:[90m {"requestsFinished":1,"requestsFailed":0,"retryHistogram":[1],"requestAvgFailedDurationMillis":null,"requestAvgFinishedDurationMillis":2865,"requestsFinishedPerMinute":19,"requestsFailedPerMinute":0,"requestTotalDurationMillis":2865,"requestsTotal":1,"crawlerRuntimeMillis":3087}[39m
+[32mINFO[39m [33m CheerioCrawler:[39m Finished! Total 1 requests: 1 succeeded, 0 failed.[90m {"terminal":true}[39m
+[32mINFO[39m  Scraping completed successfully![90m {"totalItems":3}[39m

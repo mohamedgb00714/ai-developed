@@ -1,0 +1,117 @@
+{
+    "actorSpecification": 1,
+    "fields": {
+        "type": "object",
+        "properties": {
+            "owner": {
+                "type": "string",
+                "description": "Repository owner username"
+            },
+            "repositoryName": {
+                "type": "string",
+                "description": "Repository name"
+            },
+            "fullName": {
+                "type": "string",
+                "description": "Full repository name (owner/repo)"
+            },
+            "url": {
+                "type": "string",
+                "format": "uri",
+                "description": "GitHub repository URL"
+            },
+            "description": {
+                "type": "string",
+                "description": "Repository description"
+            },
+            "language": {
+                "type": "string",
+                "description": "Primary programming language"
+            },
+            "stars": {
+                "type": "integer",
+                "description": "Total stars count"
+            },
+            "forks": {
+                "type": "integer",
+                "description": "Total forks count"
+            },
+            "starsToday": {
+                "type": "integer",
+                "description": "Stars gained today/this period"
+            },
+            "builtBy": {
+                "type": "array",
+                "description": "Top contributors",
+                "items": {
+                    "type": "object",
+                    "properties": {
+                        "username": {
+                            "type": "string"
+                        },
+                        "profileUrl": {
+                            "type": "string",
+                            "format": "uri"
+                        }
+                    }
+                }
+            },
+            "scrapedAt": {
+                "type": "string",
+                "format": "date-time",
+                "description": "Timestamp when data was scraped"
+            }
+        },
+        "required": ["owner", "repositoryName", "fullName", "url"]
+    },
+    "views": {
+        "overview": {
+            "title": "Overview",
+            "description": "All scraped trending repositories",
+            "transformation": {
+                "fields": [
+                    "fullName",
+                    "description",
+                    "language",
+                    "stars",
+                    "forks",
+                    "starsToday",
+                    "url"
+                ]
+            },
+            "display": {
+                "component": "table",
+                "properties": {
+                    "fullName": {
+                        "label": "Repository",
+                        "format": "text"
+                    },
+                    "description": {
+                        "label": "Description",
+                        "format": "text"
+                    },
+                    "language": {
+                        "label": "Language",
+                        "format": "text"
+                    },
+                    "stars": {
+                        "label": "⭐ Stars",
+                        "format": "number"
+                    },
+                    "forks": {
+                        "label": "🍴 Forks",
+                        "format": "number"
+                    },
+                    "starsToday": {
+                        "label": "🔥 Stars Today",
+                        "format": "number"
+                    },
+                    "url": {
+                        "label": "URL",
+                        "format": "link"
+                    }
+                }
+            }
+        }
+    }
+}

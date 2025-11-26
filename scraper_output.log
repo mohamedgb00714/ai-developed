@@ -1,0 +1,10 @@
+Run: npm run start
+
+> ai-developed@0.0.1 start
+> npm run start:dev
+
+
+> ai-developed@0.0.1 start:dev
+> tsx src/main.ts
+
+[32mINFO[39m  System info[90m {"apifyVersion":"3.5.2","apifyClientVersion":"2.20.0","crawleeVersion":"3.15.3","osType":"Linux","nodeVersion":"v24.10.0"}[39m

@@ -1,0 +1,47 @@
+{
+    "title": "GitHub Trending Scraper Input",
+    "type": "object",
+    "schemaVersion": 1,
+    "properties": {
+        "language": {
+            "title": "Programming Language",
+            "type": "string",
+            "description": "Filter by programming language (e.g., javascript, python, go). Leave empty for all languages.",
+            "editor": "textfield",
+            "default": ""
+        },
+        "dateRange": {
+            "title": "Date Range",
+            "type": "string",
+            "description": "Time period for trending repositories",
+            "editor": "select",
+            "enum": ["daily", "weekly", "monthly"],
+            "enumTitles": ["Today", "This Week", "This Month"],
+            "default": "daily"
+        },
+        "spokenLanguage": {
+            "title": "Spoken Language",
+            "type": "string",
+            "description": "Filter by natural language (e.g., en, zh, es). Leave empty for all.",
+            "editor": "textfield",
+            "default": ""
+        },
+        "maxItems": {
+            "title": "Maximum Items",
+            "type": "integer",
+            "description": "Maximum number of repositories to scrape (0 = unlimited)",
+            "default": 25,
+            "minimum": 0
+        },
+        "proxyConfiguration": {
+            "title": "Proxy Configuration",
+            "type": "object",
+            "description": "Proxy settings for accessing GitHub",
+            "editor": "proxy",
+            "default": {
+                "useApifyProxy": false
+            }
+        }
+    },
+    "required": []
+}

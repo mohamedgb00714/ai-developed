@@ -1,0 +1,17 @@
+{
+	"actorSpecification": 1,
+	"name": "github-trending-scraper",
+	"title": "GitHub Trending Repositories Scraper",
+	"description": "Scrapes trending repositories from GitHub with filters for language, date range, and spoken language. Extracts repository name, owner, description, stars, forks, language, stars today, and GitHub URL.",
+	"version": "1.0",
+	"meta": {
+		"templateId": "ts-crawlee-puppeteer-chrome",
+		"generatedBy": "Claude Sonnet 4.5"
+	},
+	"input": "./input_schema.json",
+	"output": "./output_schema.json",
+	"storages": {
+		"dataset": "./dataset_schema.json"
+	},
+	"dockerfile": "../Dockerfile"
+}
